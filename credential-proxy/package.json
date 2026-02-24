@@ -1,0 +1,10 @@
+{
+  "name": "@reasonlayer/credential-proxy",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "test": "go test -v ./...",
+    "test:once": "go test -v ./...",
+    "build": "CGO_ENABLED=0 go build -o credential-proxy ."
+  }
+}

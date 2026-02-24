@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Go binaries and build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+credential-proxy/credential-proxy
+device-proxy/device-proxy
+device-proxy/reasonlayer
+device-proxy/reasonlayer-darwin-arm64
+device-proxy/reasonlayer-linux-*
+
+# Go test artifacts
+*.test
+*.out
+/vendor/
+
+# Turbo
+.turbo/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
